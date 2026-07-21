@@ -1,0 +1,24 @@
+name: CRACI setup
+description: Configure a CRACI job.
+author: CRACI
+
+branding:
+  icon: settings
+  color: purple
+
+inputs:
+  size:
+    description: Compute size. See https://docs.craci.com/guides/runner-workflows/
+    required: false
+    default: "2"
+  image:
+    description: Runner image. See https://docs.craci.com/guides/runner-workflows/
+    required: false
+    default: default
+  experimental:
+    description: Experimental configuration. See https://docs.craci.com/guides/setup-action-experimental/
+    required: false
+
+runs:
+  using: node20
+  main: dist/index.js
